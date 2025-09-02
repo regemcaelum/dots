@@ -18,7 +18,6 @@ Plugin 'vim-scripts/Gundo'
 Plugin 'wesQ3/vim-windowswap'
 Plugin 'junegunn/fzf.vim'
 Plugin 'junegunn/fzf'
-Plugin 'alok/notational-fzf-vim'
 Plugin 'godlygeek/tabular'
 
 " Generic Programming Support
@@ -31,6 +30,7 @@ Plugin 'WolfgangMehner/vim-plugins'
 Plugin 'honza/vim-snippets'
 Plugin 'Townk/vim-autoclose'
 Plugin 'tomtom/tcomment_vim'
+Plugin 'BurntSushi/ripgrep'
 
 " Markdown/Writting
 Plugin 'tpope/vim-surround'
@@ -90,8 +90,7 @@ set wildignore+=*.o,*.obj,.git,*.pyc
 set wildignore+=eggs/**
 set wildignore+=*.egg-info/**
 
-let mapleader = ","
-map <Leader>n <plug>NERDTreeTabsToggle<CR>
+let mapleader=","
 
 " Set working directory
 nnoremap <leader>. :lcd %:p:h<CR>
@@ -137,7 +136,6 @@ set nowrap
 set linebreak
 set showmatch		"highlight matching parenthesis
 set backspace=indent,eol,start
-let g:vimwiki_list=[{'path':'~/.wiki/'}]
 set autoindent      " Indent automatically
 set tabstop=4		" 4 space tab
 set expandtab		" use spaces for tabs
@@ -190,7 +188,7 @@ nnoremap <space> za
 "Line Shortcuts{{{
 nnoremap j gj
 nnoremap k gk
-nnoremap gV'[v']
+nnoremap gV' [v']
 "}}}
 "Insert Completion{{{
 set completeopt=menuone,longest,preview
