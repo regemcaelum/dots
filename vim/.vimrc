@@ -1,64 +1,66 @@
 set nocompatible              " Don't be compatible with vi
-filetype on                   " try to detect filetypes
+filetype off                  " try to detect filetypes
 
-set rtp+=~/.vim/bundle/vundle/
-call vundle#rc()
-Bundle 'gmarik/vundle'
+" set the runtime path to include Vundle and initialize
+set rtp+=~/.vim/bundle/Vundle.vim
+call vundle#begin()
 
 " My Bundles here:
 " original repos on github
+Plugin 'VundleVim/Vundle.vim'
 
 " Utility
+Plugin 'tpope/vim-commentary'
+Plugin 'tpope/vim-unimpaired'
 Plugin 'ervandew/supertab'
-Plugin 'Lokaltog/vim-easymotion'
 Plugin 'scrooloose/nerdtree'
 Plugin 'vim-scripts/Gundo'
-Plugin 'phleet/vim-mercenary'
 Plugin 'wesQ3/vim-windowswap'
-Plugin 'SirVer/ultisnips'
 Plugin 'junegunn/fzf.vim'
 Plugin 'junegunn/fzf'
+Plugin 'alok/notational-fzf-vim'
 Plugin 'godlygeek/tabular'
-Plugin 'tpope/vim-dispatch'
 
 " Generic Programming Support
 Plugin 'Valloric/YouCompleteMe'
+Plugin 'SirVer/ultisnips'
 Plugin 'vim-syntastic/syntastic'
-Plugin 'msanders/snipmate.vim'
+Plugin 'garbas/snipmate.vim'
 Plugin 'gilsondev/searchtasks.vim'
 Plugin 'WolfgangMehner/vim-plugins'
 Plugin 'honza/vim-snippets'
 Plugin 'Townk/vim-autoclose'
 Plugin 'tomtom/tcomment_vim'
-Plugin 'tobyS/vmustache'
 
 " Markdown/Writting
 Plugin 'tpope/vim-surround'
-Plugin 'plasticboy/vim-markdown'
-Plugin 'jtratner/vim-flavored-markdown'
+Plugin 'tpope/vim-markdown'
+Plugin 'vim-scripts/DoxygenToolkit'
 
 " Git Support
-Plugin 'kablamo/vim-git-log'
-Plugin 'gregsexton/gitv'
+Plugin 'airblade/vim-gitgutter'
+"Plugin 'kablamo/vim-git-log'
+"Plugin 'gregsexton/gitv'
 Plugin 'tpope/vim-fugitive'
 
 " C/C++ Support
 
 " Python Support
-Plugin 'hynek/vim-python-pep8-indent'
+Plugin 'Vimjas/vim-python-pep8-indent'
 Plugin 'nvie/vim-flake8'
 
 " Web-Dev Support (PHP, JS, HTML, CSS)
-Plugin 'wookiehangover/jshint.vim'
 Plugin 'maksimr/vim-jsbeautify'
-Plugin 'phpvim/phpcd.vim'
-Plugin 'tobyS/pdv'
 
 " Theme/Interface
 Plugin 'vim-airline/vim-airline'
 Plugin 'vim-airline/vim-airline-themes'
 Plugin 'flazz/vim-colorschemes'
 Plugin 'ryanoasis/vim-devicons'
+
+
+call vundle#end()
+filetype plugin indent on     " enable loading indent file for filetype
 
 let g:HardMode_level = 'wannabe'
 autocmd VimEnter,BufNewFile,BufReadPost * silent! call HardMode()
@@ -76,7 +78,7 @@ map <c-h> <c-w>h
 " Basic Settings
 " ==========================================================
 syntax on                     " syntax highlighing
-filetype indent plugin on     " enable loading indent file for filetype
+filetype on		      " try to detect filetypes
 set numberwidth=1             " using only 1 column (and 1 space) while possible
 set title                     " show title in console title bar
 
